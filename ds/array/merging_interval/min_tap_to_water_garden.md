@@ -10,6 +10,8 @@ Note:
 ```
 <img width="1336" height="1111" alt="image" src="https://github.com/user-attachments/assets/47bc6ca6-b69f-45aa-a13f-06bfe7ccdf62" />
 
+
+``` python
 class Solution:
     def minTaps(self, n: int, ranges: list[int]) -> int:
         intervals = []
@@ -43,5 +45,5 @@ class Solution:
 
         return count
 
-
+```
 
