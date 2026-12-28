@@ -1,4 +1,4 @@
-"""
+```
 https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/description/
 
 
@@ -7,7 +7,7 @@ Note:
 1- sort starting points in ascending order, if both points are same then sort ending points in descending order.
 2- when merging the intervals extend the end to the max of all intervals
 3- identify the gap, if there maxend is not increasing than previous end.
-"""
+```
 <img width="1336" height="1111" alt="image" src="https://github.com/user-attachments/assets/47bc6ca6-b69f-45aa-a13f-06bfe7ccdf62" />
 
 class Solution:
